@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Confirmed — AUREA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="confirmation.css">
+</head>
+<body class="confirmation-page">
+  <header class="confirmation-header">
+    <a class="brand" href="index.html" aria-label="Aurea home">AUREA</a>
+    <a class="continue-link" href="index.html">Continue shopping</a>
+  </header>
+
+  <main class="confirmation-content">
+    <div class="confirmation-check" aria-hidden="true">✓</div>
+    <p class="eyebrow">Payment successful</p>
+    <h1>Thank you for your order.</h1>
+    <p class="confirmation-copy">A confirmation has been prepared for your purchase. We are getting your order ready.</p>
+
+    <div class="receipt">
+      <div class="receipt-row">
+        <div><span>Order number</span><strong id="orderId">—</strong></div>
+        <div><span>Order date</span><strong id="orderDate">—</strong></div>
+        <div><span>Payment</span><strong id="orderPayment">—</strong></div>
+      </div>
+      <div class="receipt-items" id="receiptItems"></div>
+      <div class="receipt-total"><span>Order total</span><strong id="orderTotal">$0</strong></div>
+    </div>
+
+    <a class="primary-button confirmation-button" href="index.html">Back to shop <span>→</span></a>
+  </main>
+  <script src="confirmation.js"></script>
+</body>
+</html>

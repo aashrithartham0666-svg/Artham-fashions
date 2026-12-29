@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Account — AUREA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body class="profile-page">
+  <header class="profile-header">
+    <a class="brand" href="index.html" aria-label="Aurea home">AUREA</a>
+    <nav class="profile-nav" aria-label="Profile navigation">
+      <a href="index.html">Shop</a>
+      <button id="signOutButton" type="button">Sign out</button>
+    </nav>
+  </header>
+
+  <main class="profile-layout">
+    <aside class="profile-sidebar">
+      <p class="eyebrow">My account</p>
+      <h1 id="customerName">Welcome</h1>
+      <p id="customerEmail" class="customer-email"></p>
+      <nav class="account-menu" aria-label="Account sections">
+        <button class="active" type="button" data-section="overview">Overview</button>
+        <button type="button" data-section="orders">Orders</button>
+        <button type="button" data-section="wishlist">Wishlist</button>
+        <button type="button" data-section="details">Personal details</button>
+      </nav>
+    </aside>
+
+    <section class="profile-content">
+      <div class="account-section active" id="overview">
+        <div class="section-heading profile-section-heading">
+          <div>
+            <p class="eyebrow">Good to see you</p>
+            <h2>Account overview</h2>
+          </div>
+        </div>
+
+        <div class="overview-grid">
+          <article class="overview-card">
+            <span class="card-number">0</span>
+            <h3>Recent orders</h3>
+            <p>Your purchase history will appear here.</p>
+            <button type="button" data-open="orders">View orders →</button>
+          </article>
+          <article class="overview-card">
+            <span class="card-number">0</span>
+            <h3>Saved items</h3>
+            <p>Items you save will be waiting for you.</p>
+            <button type="button" data-open="wishlist">View wishlist →</button>
+          </article>
+        </div>
+      </div>
+
+      <div class="account-section" id="orders">
+        <div class="empty-profile-panel">
+          <p class="eyebrow">Purchase history</p>
+          <h2>No orders yet</h2>
+          <p>When you place an order, you can track it and review your purchase here.</p>
+          <a class="primary-button" href="index.html">Start shopping <span>→</span></a>
+        </div>
+      </div>
+
+      <div class="account-section" id="wishlist">
+        <div class="empty-profile-panel">
+          <p class="eyebrow">Saved for later</p>
+          <h2>Your wishlist is empty</h2>
+          <p>Save pieces you love and find them together in this view.</p>
+          <a class="primary-button" href="index.html#shop">Explore collection <span>→</span></a>
+        </div>
+      </div>
+
+      <div class="account-section" id="details">
+        <p class="eyebrow">Account information</p>
+        <h2>Personal details</h2>
+        <form class="details-form" id="detailsForm">
+          <label>Display name<input id="displayName" type="text" autocomplete="name"></label>
+          <label>Email address<input id="detailEmail" type="email" autocomplete="email"></label>
+          <button class="primary-button profile-save" type="submit">Save details <span>→</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="profile-toast" id="profileToast" role="status">Details saved</div>
+  <script src="profile.js"></script>
+</body>
+</html>

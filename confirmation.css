@@ -1,0 +1,46 @@
+.confirmation-page { min-height: 100vh; background: var(--paper); }
+.confirmation-header {
+  height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4.5%;
+  border-bottom: 1px solid var(--line);
+}
+.continue-link { color: var(--ink); text-decoration: none; font-size: 12px; font-weight: 600; }
+.confirmation-content { max-width: 720px; margin: 0 auto; padding: 58px 24px 80px; text-align: center; }
+.confirmation-check {
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--sage);
+  color: white;
+  font-size: 24px;
+}
+.confirmation-content .eyebrow { margin-bottom: 10px; }
+.confirmation-content h1 { margin: 0; font-family: "Manrope", sans-serif; font-size: clamp(38px, 5vw, 56px); letter-spacing: -.05em; }
+.confirmation-copy { max-width: 520px; margin: 16px auto 34px; color: var(--muted); font-size: 13px; line-height: 1.7; }
+.receipt { border: 1px solid var(--line); background: #f7f5ef; text-align: left; }
+.receipt-row { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--line); }
+.receipt-row div { display: flex; flex-direction: column; gap: 7px; padding: 18px; border-right: 1px solid var(--line); }
+.receipt-row div:last-child { border-right: 0; }
+.receipt-row span { color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: .08em; }
+.receipt-row strong { font-size: 12px; }
+.receipt-items { padding: 8px 18px; }
+.receipt-item { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 12px; }
+.receipt-item:last-child { border-bottom: 0; }
+.receipt-item p { margin: 4px 0 0; color: var(--muted); font-size: 10px; }
+.receipt-total { display: flex; justify-content: space-between; padding: 18px; border-top: 1px solid var(--line); font-size: 13px; }
+.confirmation-button { margin: 28px auto 0; }
+
+@media (max-width: 620px) {
+  .confirmation-header { height: 64px; padding: 0 18px; }
+  .confirmation-content { padding-top: 42px; }
+  .confirmation-content h1 { font-size: 38px; }
+  .receipt-row { grid-template-columns: 1fr; }
+  .receipt-row div { border-right: 0; border-bottom: 1px solid var(--line); }
+  .receipt-row div:last-child { border-bottom: 0; }
+}

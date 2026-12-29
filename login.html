@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Login — AUREA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="login.css">
+</head>
+<body class="login-page">
+  <header class="login-header">
+    <a class="brand" href="index.html" aria-label="Aurea home">AUREA</a>
+    <a class="back-link" href="index.html">← Back to shop</a>
+  </header>
+
+  <main class="login-layout">
+    <section class="login-visual" aria-label="Aurea collection">
+      <div class="visual-copy">
+        <p>The considered edit</p>
+        <span>New arrivals for the season</span>
+      </div>
+    </section>
+
+    <section class="login-content">
+      <div class="login-card">
+        <p class="eyebrow">Customer account</p>
+        <h1>Welcome back</h1>
+        <p class="login-subtitle">Sign in to view your orders, wishlist and personal details.</p>
+
+        <form id="loginForm">
+          <label>Email address
+            <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+          </label>
+          <label>Password
+            <div class="password-field">
+              <input id="passwordInput" type="password" name="password" placeholder="Enter your password" autocomplete="current-password" required minlength="6">
+              <button id="togglePassword" type="button" aria-label="Show password">Show</button>
+            </div>
+          </label>
+
+          <div class="form-row">
+            <label class="remember">
+              <input type="checkbox" name="remember">
+              <span>Remember me</span>
+            </label>
+            <a href="#" id="forgotLink">Forgot password?</a>
+          </div>
+
+          <button class="login-button" type="submit">Sign in <span>→</span></button>
+        </form>
+
+        <div class="divider"><span>or continue with</span></div>
+        <div class="social-login">
+          <button type="button" aria-label="Continue with Google">
+            <span class="google-mark">G</span> Google
+          </button>
+          <button type="button" aria-label="Continue with Apple">
+            <span class="apple-mark">●</span> Apple
+          </button>
+        </div>
+
+        <p class="create-account">New to Aurea? <a href="#">Create an account</a></p>
+      </div>
+    </section>
+  </main>
+
+  <div class="login-toast" id="loginToast" role="status">Welcome back</div>
+  <script src="login.js"></script>
+</body>
+</html>
